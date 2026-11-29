@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/compact-dark.svg">
-  <img src="assets/compact-light.svg" width="100%" alt="Hey, I’m Saake. A knot drawn in ASCII turns beside my name.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+  <img src="assets/hello-light.svg" width="100%" alt="Hey, I’m Saake. A little cat bats at a spinning ball of ASCII yarn.">
 </picture>
 
 ### Things I’ve made
