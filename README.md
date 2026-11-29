@@ -1,22 +1,25 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
-  <img src="assets/hello-light.svg" width="100%" alt="Hey, I’m Saake. A doodled cat bats at a ball of ASCII yarn.">
-</picture>
+<img src="assets/saake-landscape.svg" width="100%" alt="Hey, I’m Saake. A red train crosses a mountain viaduct.">
 
-If you try one thing here, open **[Hand ASCII](https://ascii.saake.dev)**. Hold up your hand and the little knot follows it. There’s a theremin in there too, so you can play a note by waving at your webcam.
+I tend to have a few things open. There’s usually a tool I want for my own computer, a game I’m poking around in, and a browser tab making some kind of noise.
 
-### A few things I’ve made
+### Things I’ve made
 
-**[Thread](https://saake.dev/work/thread)** started with a small annoyance. If I left my desk and opened Telegram, I wanted to pick up the conversation where I’d left it. Now both talk to the same assistant. I built a dashboard so I could see what each conversation cost.
+[![Thread — one conversation, two screens](assets/work-thread.svg)](https://saake.dev/work/thread)
 
-**[Markd](https://saake.dev/work/markd)** is a local prototype for turning a printed paper into a quiz. My favorite detail is the answer key. A teacher gets to check each answer against the original page before a student sees it.
+I wanted to leave my desk halfway through a conversation and finish it on my phone. Thread shares the conversation between my terminal and Telegram. I added a little dashboard for the part I kept wondering about: what did that last reply cost?
 
-**[Relay](https://saake.dev/work/relay)** is how I worked with a group of AI agents on a client website and pitch deck. They passed drafts back and forth. I opened each build in a browser, picked what to keep, and sent the awkward bits back for another pass.
+[![Markd — from paper to a quiz](assets/work-markd.svg)](https://saake.dev/work/markd)
 
-### Currently on my desk
+Give Markd a printed question paper and it draws up a quiz. This one’s still a prototype. A teacher gets the original page beside the draft, so they can catch a misread answer before it reaches a student.
 
-I made a Rust tool to help me find my first issue to work on in someone else’s repo. It led me to a sorting bug in Cube’s playground. [Here’s the fix I submitted.](https://github.com/cube-js/cube/pull/13124)
+[![Waveline — music you can see](assets/work-waveline.svg)](https://github.com/saakedev/waveline)
 
-I’m also trying to draw a first-person Roblox game entirely out of characters. So far, the experiment is figuring out how many letters a room can hold before the frame rate gives up.
+A Spotify player with a canvas for the album art to spill into. Share a tab’s audio and the bass, mids and treble feed the visuals. There’s a simulated signal for playing with the patterns in silence, too.
 
-[More of my work](https://saake.dev) · [Instagram](https://www.instagram.com/saakedev/) · [Say hi](mailto:hi@saake.dev)
+<img src="assets/desk.svg" width="100%" alt="On my desk">
+
+**MyOracle** is the Rust window I use to look in on my server. CPU, memory and the busiest processes fit on one screen. **Cities: Skylines II** is the other kind of systems work on my desk: I’ve been giving a local assistant eyes inside a city save.
+
+And if you just want to mess around for a minute, [here’s my webcam theremin](https://ascii.saake.dev). Move one hand for pitch and the other for volume.
+
+[My website](https://saake.dev) · [Instagram](https://www.instagram.com/saakedev/) · [Say hi](mailto:hi@saake.dev)
