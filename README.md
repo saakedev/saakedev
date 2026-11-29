@@ -1,23 +1,34 @@
-### Hi, I'm Aryan (Saake) 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="saake* — AI systems that actually run. A torus knot drawn in characters turns slowly beside the wordmark." src="assets/banner-light.svg" width="100%">
+</picture>
 
-**Web Developer, AI Systems Architect & Automation Builder** based in Ludhiana, India.
+I turn messy problems into AI systems that actually run. I set the direction, agents do most of the typing, and I check every build in a real browser before it ships as a release I can roll back.
 
-I engineer autonomous AI bot pipelines, automated company workflows, and high-performance web applications.
+**[saake.dev](https://saake.dev)** · **[try Hand ASCII](https://ascii.saake.dev)** · **hi@saake.dev**
 
----
+### Selected work
 
-### 🛠️ Featured Systems & Architectures
+| | |
+|:--|:--|
+| **[Relay](https://saake.dev/work/relay)** | A studio of agents with one human direction. Research, design, code and critique move between agents through written handoffs. It built a full website and pitch deck for a real client.<br>`49 releases` `138 checked routes` |
+| **[Thread](https://saake.dev/work/thread)** | One assistant across desktop, terminal and Telegram, sharing one memory store and model gateway. I built a cost and capacity dashboard into OmniRoute.<br>`42 models` `10 provider routes` |
+| **[Markd](https://saake.dev/work/markd)** | Printed paper in, ready-to-take quiz out. AI drafts the questions; a teacher checks every key against the page before students see it.<br>`Next.js` `SQLite` `Expo` |
+| **[Hand ASCII](https://ascii.saake.dev)** | Move a 3D figure made of characters with your bare hand. Tracking runs on your device; a phone can pair with a 4-digit code.<br>`Three.js` `MediaPipe` `WebSockets` |
 
-- **[saake.dev](https://saake.dev)** — Personal portfolio & systems showcase engineered for performance (Next.js 16, Turbopack, Framer Motion).
-- **[SkillBridge](https://github.com/RealSaake/SkillBridge)** — Open-source peer mentorship platform with structured session tracking and milestone roadmaps.
-- **[LoveQuest](https://github.com/RealSaake/LoveQuest)** — Private relationship companion with AES-GCM 256 encrypted voice memos and real-time state synchronization.
-- **[Waveline](https://github.com/RealSaake/waveline)** — Real-time audio frequency visualization environment powered by Web Audio API and HTML5 Canvas.
-- **Jarvis Infrastructure** — Distributed 24/7 AI orchestration gateway running across Oracle Cloud and desktop environments with persistent dual-peer memory.
+### On the bench
 
----
+- **repo-scout**: a Rust CLI and desktop app that tracks rising GitHub repos, ranks issues worth contributing to, and has Claude and Codex read the trends side by side.
+- **MyOracle**: a native Rust console for an Oracle Cloud server. Signed OCI API calls plus a read-only sampler over SSH, with no browser engine.
+- **Cities: Skylines II agent bridge**: an in-game mod and MCP server that let local AI agents inspect a city and, when allowed, build in it.
+- **A first-person Roblox game drawn in characters**: still in research.
 
-### 🌐 Connect & Collaborate
+These live on my machine for now.
 
-- **Portfolio:** [saake.dev](https://saake.dev)
-- **Email:** [contact@saake.dev](mailto:contact@saake.dev)
-- **Twitter/X:** [@RealSaake](https://x.com/RealSaake)
+### How I work
+
+**Shape** the problem → **Build** with agents that each own a part → **Challenge** the output and send weak work back → **Release** only after I've used it myself.
+
+### Tools
+
+Claude Code · Codex · MCP · TypeScript · Rust · Python · Node · Three.js · Docker · Caddy · Cloudflare · Oracle Cloud
