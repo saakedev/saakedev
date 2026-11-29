@@ -1,4 +1,7 @@
-<img src="assets/saake-landscape.svg" width="100%" alt="Hey, I’m Saake. A red train crosses a mountain viaduct.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/compact-dark.svg">
+  <img src="assets/compact-light.svg" width="100%" alt="Hey, I’m Saake. A knot drawn in ASCII turns beside my name.">
+</picture>
 
 ### Things I’ve made
 
