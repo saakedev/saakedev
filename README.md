@@ -18,7 +18,7 @@ I turn messy problems into AI systems that actually run. I set the direction, ag
 
 ### On the bench
 
-- **repo-scout**: a Rust CLI and desktop app that tracks rising GitHub repos, ranks issues worth contributing to, and has Claude and Codex read the trends side by side.
+- **repo-scout**: a Rust CLI and desktop app that tracks rising GitHub repos, ranks issues worth contributing to, and has Claude and Codex read the trends side by side. Its first find is in review: [cube-js/cube#13124](https://github.com/cube-js/cube/pull/13124).
 - **MyOracle**: a native Rust console for an Oracle Cloud server. Signed OCI API calls plus a read-only sampler over SSH, with no browser engine.
 - **Cities: Skylines II agent bridge**: an in-game mod and MCP server that let local AI agents inspect a city and, when allowed, build in it.
 - **A first-person Roblox game drawn in characters**: still in research.
