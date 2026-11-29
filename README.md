@@ -9,7 +9,7 @@
 
 <img src="assets/mini-markd.svg" width="22" height="22" align="absmiddle" alt=""> **[Markd](https://saake.dev/work/markd)** turns a printed paper into a quiz. It’s a prototype, with a teacher checking the answers.
 
-<img src="assets/mini-waveline.svg" width="22" height="22" align="absmiddle" alt=""> **[Waveline](https://github.com/saakedev/waveline)** draws whatever I’m listening to. Share a tab with audio and watch the bass kick in.
+<img src="assets/mini-waveline.svg" width="22" height="22" align="absmiddle" alt=""> Drop a song into **[Waveline](https://saake.dev/lab/waveline/)** and pick your favorite few seconds. It draws a record sleeve from that bit.
 
 ### On my desk
 
