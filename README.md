@@ -9,12 +9,12 @@ I turn messy problems into AI systems that actually run. I set the direction, ag
 
 ### Selected work
 
-| | |
-|:--|:--|
-| **[Relay](https://saake.dev/work/relay)** | A studio of agents with one human direction. Research, design, code and critique move between agents through written handoffs. It built a full website and pitch deck for a real client.<br>`49 releases` `138 checked routes` |
-| **[Thread](https://saake.dev/work/thread)** | One assistant across desktop, terminal and Telegram, sharing one memory store and model gateway. I built a cost and capacity dashboard into OmniRoute.<br>`42 models` `10 provider routes` |
-| **[Markd](https://saake.dev/work/markd)** | Printed paper in, ready-to-take quiz out. AI drafts the questions; a teacher checks every key against the page before students see it.<br>`Next.js` `SQLite` `Expo` |
-| **[Hand ASCII](https://ascii.saake.dev)** | Move a 3D figure made of characters with your bare hand. Tracking runs on your device; a phone can pair with a 4-digit code.<br>`Three.js` `MediaPipe` `WebSockets` |
+<table>
+<tr><td valign="top"><b><a href="https://saake.dev/work/relay">Relay</a></b></td><td>A studio of agents with one human direction. Research, design, code and critique move between agents through written handoffs. It built a full website and pitch deck for a real client.<br><code>49 releases</code> <code>138 checked routes</code></td></tr>
+<tr><td valign="top"><b><a href="https://saake.dev/work/thread">Thread</a></b></td><td>One assistant across desktop, terminal and Telegram, sharing one memory store and model gateway. I built a cost and capacity dashboard into OmniRoute.<br><code>42 models</code> <code>10 provider routes</code></td></tr>
+<tr><td valign="top"><b><a href="https://saake.dev/work/markd">Markd</a></b></td><td>Printed paper in, ready-to-take quiz out. AI drafts the questions; a teacher checks every key against the page before students see it.<br><code>Next.js</code> <code>SQLite</code> <code>Expo</code></td></tr>
+<tr><td valign="top"><b><a href="https://ascii.saake.dev">Hand&nbsp;ASCII</a></b></td><td>Move a 3D figure made of characters with your bare hand. Tracking runs on your device; a phone can pair with a 4-digit code.<br><code>Three.js</code> <code>MediaPipe</code> <code>WebSockets</code></td></tr>
+</table>
 
 ### On the bench
 
