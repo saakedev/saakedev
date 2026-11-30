@@ -9,7 +9,7 @@
 
 <img src="assets/mini-markd.svg" width="22" height="22" align="absmiddle" alt=""> **[Markd](https://saake.dev/work/markd)** turns a printed paper into a quiz. It’s a prototype, with a teacher checking the answers.
 
-<img src="assets/mini-waveline.svg" width="22" height="22" align="absmiddle" alt=""> Drop a song into **[Waveline](https://saake.dev/lab/waveline/)** and pick your favorite few seconds. It draws a record sleeve from that bit.
+<img src="assets/mini-waveline.svg" width="22" height="22" align="absmiddle" alt=""> I put a Spotify player in **[Waveline](https://saake.dev/lab/waveline/)**. Drop in your own song and you can fly through the bassline, then pick a moment to keep as a record sleeve.
 
 ### On my desk
 
